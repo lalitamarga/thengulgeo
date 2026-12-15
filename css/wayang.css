@@ -1,0 +1,19 @@
+.putar{max-width:420px;margin-inline:auto}
+.panggung{position:relative;border-radius:8px;border:2px solid var(--emas);background:radial-gradient(ellipse at 50% 25%,rgba(240,203,94,.3),#1c0f09 72%);padding:.6rem .6rem 2rem;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.panggung:active{cursor:grabbing}
+.sv svg{width:min(215px,60vw);margin:0 auto;overflow:visible;filter:drop-shadow(0 8px 16px rgba(0,0,0,.6))}
+.hs{cursor:pointer;animation:denyut 2.2s ease-in-out infinite}
+.hs:hover{filter:drop-shadow(0 0 7px #F0CB5E)}
+.hs.dipilih{animation:none;filter:drop-shadow(0 0 10px #fff) drop-shadow(0 0 4px #F0CB5E)}
+@keyframes denyut{0%,100%{filter:drop-shadow(0 0 0 #F0CB5E)}50%{filter:drop-shadow(0 0 8px #F0CB5E)}}
+.petunjuk{position:absolute;left:0;right:0;bottom:.5rem;text-align:center;font-weight:800;font-size:.8rem;color:var(--emas-t)}
+.kontrol-putar{display:flex;gap:.5rem;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:.7rem}
+.kontrol-putar input{flex:1;min-width:120px}
+.kontrol-putar .tombol{padding:.5rem .9rem;font-size:.9rem}
+.etno-atas{display:grid;grid-template-columns:minmax(280px,420px) 1fr;gap:2rem;align-items:start;margin-bottom:2rem}
+@media(max-width:860px){.etno-atas{grid-template-columns:1fr}}
+.hasil-pilih{min-height:300px}
+.hasil-pilih.kosong{display:grid;place-items:center;text-align:center}
+.hasil-pilih .bentuk{width:min(210px,60vw);margin:0 auto 1rem}
+.hasil-pilih.muncul .bentuk{animation:muncul .6s cubic-bezier(.3,1.6,.5,1)}
+@keyframes muncul{from{transform:scale(.3) translateY(40px);opacity:0}to{transform:none;opacity:1}}

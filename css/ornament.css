@@ -1,0 +1,21 @@
+/* Motif batik (garis emas di atas kayu), SVG inline */
+.batik{
+  background-color:var(--kayu);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cg fill='none' stroke='%23D4A017' stroke-opacity='.16' stroke-width='1.5'%3E%3Cellipse cx='20' cy='20' rx='14' ry='6'/%3E%3Cellipse cx='20' cy='20' rx='6' ry='14'/%3E%3Cellipse cx='60' cy='60' rx='14' ry='6'/%3E%3Cellipse cx='60' cy='60' rx='6' ry='14'/%3E%3Cellipse cx='60' cy='20' rx='14' ry='6'/%3E%3Cellipse cx='60' cy='20' rx='6' ry='14'/%3E%3Cellipse cx='20' cy='60' rx='14' ry='6'/%3E%3Cellipse cx='20' cy='60' rx='6' ry='14'/%3E%3C/g%3E%3C/svg%3E");}
+.ukir{position:relative;background:linear-gradient(160deg,var(--kayu-2),#24130c);border:1px solid rgba(212,160,23,.45);border-radius:6px;padding:1.6rem}
+.ukir::before,.ukir::after{content:"";position:absolute;width:26px;height:26px;border:3px solid var(--emas);pointer-events:none}
+.ukir::before{top:-5px;left:-5px;border-right:0;border-bottom:0;border-top-left-radius:12px}
+.ukir::after{bottom:-5px;right:-5px;border-left:0;border-top:0;border-bottom-right-radius:12px}
+.pemisah{display:flex;align-items:center;gap:1rem;margin:2rem auto;max-width:420px}
+.pemisah::before,.pemisah::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,transparent,var(--emas),transparent)}
+.pemisah svg{width:22px;height:28px;fill:var(--emas)}
+.blencong{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 35%,rgba(240,203,94,.3),transparent 60%);animation:kedip 4s ease-in-out infinite}
+@keyframes kedip{0%,100%{opacity:.75}30%{opacity:1}55%{opacity:.6}80%{opacity:.95}}
+/* Transisi kelir (tirai terbuka/tertutup) */
+.kelir{position:fixed;inset:0;z-index:100;display:flex;pointer-events:none}
+.kelir i{flex:1;background:var(--marun);border-inline:1px solid rgba(212,160,23,.5);transition:transform .7s cubic-bezier(.7,0,.3,1)}
+.kelir i:first-child{transform-origin:left;transform:scaleX(0)}
+.kelir i:last-child{transform-origin:right;transform:scaleX(0)}
+.kelir.tutup i{transform:scaleX(1)}
+.kelir.awal i{transform:scaleX(1);transition:none}
+.kelir.awal.buka i{transform:scaleX(0);transition:transform .9s cubic-bezier(.7,0,.3,1)}

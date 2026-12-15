@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 470" role="img" aria-label="Ilustrasi wayang thengul">
+  <!-- tongkat penggerak -->
+  <rect x="97" y="250" width="6" height="215" rx="3" fill="#B98A4E"/>
+  <!-- kain batik -->
+  <path d="M52 318 L148 318 L160 460 L40 460 Z" fill="#F5E6C8" stroke="#2B1810" stroke-width="2"/>
+  <g fill="none" stroke="#4A2616" stroke-width="5" stroke-linecap="round">
+    <path d="M62 340c14 8 14 24 0 32s-6 28 8 34"/><path d="M96 332c-10 14 6 24 14 34s-4 30-12 40"/>
+    <path d="M128 340c10 10 8 26-2 34s2 26 12 34"/><path d="M60 430c20-10 40 6 60-4"/>
+  </g>
+  <!-- sabuk -->
+  <rect x="54" y="296" width="92" height="26" fill="#FFF8E7" stroke="#2B1810" stroke-width="2"/>
+  <rect x="54" y="316" width="92" height="6" fill="#C0394B"/>
+  <!-- badan (tabung kayu) -->
+  <g id="badan">
+    <rect x="62" y="182" width="76" height="118" rx="6" fill="#5A1A3A" stroke="#2B1810" stroke-width="2"/>
+    <path d="M78 182 L96 230 M122 182 L104 230" stroke="#E6A8A0" stroke-width="7" stroke-dasharray="2 5" fill="none"/>
+    <circle cx="100" cy="238" r="4" fill="#D4A017"/><circle cx="100" cy="258" r="4" fill="#D4A017"/><circle cx="100" cy="278" r="4" fill="#D4A017"/>
+    <!-- lengan -->
+    <path d="M62 188 L36 192 L28 296 L46 298 L58 230 Z" fill="#5A1A3A" stroke="#2B1810" stroke-width="2"/>
+    <path d="M138 188 L164 192 L172 296 L154 298 L142 230 Z" fill="#5A1A3A" stroke="#2B1810" stroke-width="2"/>
+  </g>
+  <!-- pompom bahu -->
+  <circle cx="58" cy="186" r="11" fill="#E8394F"/><circle cx="142" cy="186" r="11" fill="#E8394F"/>
+  <!-- leher + kepala -->
+  <rect x="90" y="158" width="20" height="28" fill="#EBD9BC" stroke="#2B1810" stroke-width="2"/>
+  <ellipse cx="100" cy="132" rx="30" ry="36" fill="#F7EBD6" stroke="#2B1810" stroke-width="2"/>
+  <path d="M82 124 q8-7 15 0 M103 124 q8-7 15 0" stroke="#2B1810" stroke-width="2.5" fill="none"/>
+  <path d="M84 128 q6 3 12 0 M104 128 q6 3 12 0" stroke="#C0394B" stroke-width="2" fill="none"/>
+  <path d="M100 128 v14" stroke="#2B1810" stroke-width="2" fill="none"/>
+  <path d="M84 152 q16-6 32 0" stroke="#2B1810" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M90 158 q10 5 20 0" stroke="#C0394B" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- mahkota -->
+  <g id="mahkota">
+    <path d="M68 108 q32-14 64 0 l-3 12 q-29-10-58 0 Z" fill="#7FB5C9" stroke="#2B1810" stroke-width="2"/>
+    <rect x="70" y="52" width="60" height="58" rx="4" fill="#161010" stroke="#2B1810" stroke-width="2"/>
+    <rect x="70" y="98" width="60" height="9" fill="#D4A017"/>
+    <path d="M78 72 q10-10 22 0 q12-10 22 0" fill="none" stroke="#D4A017" stroke-width="3"/>
+    <path d="M78 86 q10-8 22 0 q12-8 22 0" fill="none" stroke="#D4A017" stroke-width="2"/>
+    <path d="M100 18 L84 54 L116 54 Z" fill="#D4A017" stroke="#8A6508" stroke-width="2"/>
+  </g>
+</svg>

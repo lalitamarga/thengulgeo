@@ -1,0 +1,20 @@
+:root{
+  --kayu:#2B1810; --kayu-2:#3C2418; --krem:#F5E6C8; --emas:#D4A017; --emas-t:#F0CB5E;
+  --marun:#5A1A3A; --biru:#7FB5C9; --tosca:#1F5F5B; --teks:#F5E6C8;
+  --f-judul:'Cinzel Decorative','Philosopher',Georgia,serif;
+  --f-isi:'Nunito','Poppins',system-ui,sans-serif;
+  --lebar:1100px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--f-isi);background:var(--kayu);color:var(--teks);line-height:1.7;min-height:100vh;overflow-x:hidden}
+h1,h2,h3{font-family:var(--f-judul);color:var(--emas-t);line-height:1.25;font-weight:700}
+h1{font-size:clamp(1.9rem,6vw,3.4rem)} h2{font-size:clamp(1.3rem,3.5vw,2rem)} h3{font-size:1.15rem}
+p{max-width:68ch}
+a{color:var(--emas-t)}
+img,svg{max-width:100%;display:block}
+.wrap{width:min(var(--lebar),100% - 2rem);margin-inline:auto}
+.section{padding:3rem 0}
+.center{text-align:center}.center p{margin-inline:auto}
+:focus-visible{outline:3px solid var(--emas-t);outline-offset:3px;border-radius:4px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
